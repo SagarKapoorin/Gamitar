@@ -1,0 +1,1 @@
+{"root":["./src/config.ts","./src/index.ts","./src/server.ts","./src/types.ts","./src/routes/api.ts","./src/services/gridservice.ts","./src/services/presenceservice.ts","./src/sockets/registersockethandlers.ts","./src/state/gridstate.ts"],"version":"5.9.3"}
